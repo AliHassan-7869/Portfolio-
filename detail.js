@@ -196,7 +196,7 @@ window.addEventListener('DOMContentLoaded', () => {
   const nextTitle = document.getElementById('next-project-title');
   const nextLink = document.getElementById('next-project-link');
 
-  if (nextTitle && nextLink && nextData) {
+  if (currentIndex !== -1 && nextTitle && nextLink && nextData) {
     nextTitle.innerText = nextData.title;
     nextLink.href = `detail.html?id=${nextId}`;
   } else {
@@ -206,11 +206,13 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 
   // GSAP Entrance Animations
-  // HERO TEXT REVEAL (Sophisticated)
+  // HERO TEXT REVEAL (Word-safe so titles never break mid-word)
   const heroTitle = document.querySelector('.case-study-hero h1');
   if (heroTitle) {
     const text = heroTitle.textContent;
-    heroTitle.innerHTML = text.split('').map(char => `<span class="char">${char === ' ' ? '&nbsp;' : char}</span>`).join('');
+    heroTitle.innerHTML = text.split(' ').map(word =>
+      `<span class="word">${word.split('').map(char => `<span class="char">${char}</span>`).join('')}</span>`
+    ).join(' ');
     
     gsap.from('.char', {
       duration: 1,

@@ -284,202 +284,218 @@
     <section id="projects" class="projects-section">
       <div class="container">
         <h2 class="section-title centered">Featured <span class="gradient-text">Projects</span></h2>
-        <div class="projects-grid">
-          <!-- Project 1: InvoiceIQ AI Accounts-Payable Agent -->
-          <a href="detail.html?id=invoiceiq" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/invoiceiq.svg" alt="InvoiceIQ AI Accounts-Payable Agent">
-            </div>
-            <div class="project-info">
-              <h3>InvoiceIQ — AI Accounts-Payable Agent</h3>
-              <p>LLM accounts-payable agent ingesting 1,500+ Gmail/Outlook invoices, matching Square POs, and posting to Oracle NetSuite with human-in-the-loop approvals.</p>
-              <div class="tags">
-                <span>Oracle NetSuite</span><span>Supabase</span><span>React</span><span>Document AI</span><span>HITL</span>
-              </div>
-            </div>
-          </a>
 
-          <!-- Project 2: QA Supervisor & Instrumentation -->
-          <a href="detail.html?id=qa-supervisor" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/cvresume.jpg" alt="QA Supervisor & Instrumentation">
-            </div>
-            <div class="project-info">
-              <h3>QA Supervisor &amp; Instrumentation</h3>
-              <p>Zero-impact instrumentation shim across 142 edge functions, LLM-as-judge evaluation, token &amp; cost tracking, and 700+ automated Vitest/Playwright tests.</p>
-              <div class="tags">
-                <span>Python</span><span>Supabase</span><span>Vitest</span><span>Playwright</span><span>LLM-as-Judge</span>
+        <!-- Company Projects Group -->
+        <div class="projects-group">
+          <div class="projects-group-header">
+            <span class="project-group-badge">Production • Friday Media Group</span>
+            <h3 class="projects-group-title">Company Projects</h3>
+          </div>
+          <div class="projects-grid company-projects-grid">
+            <!-- Company Project 1: InvoiceIQ AI Accounts-Payable Agent -->
+            <a href="detail.html?id=invoiceiq" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/invoiceiq.svg" alt="InvoiceIQ AI Accounts-Payable Agent">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>InvoiceIQ — AI Accounts-Payable Agent</h3>
+                <p>LLM accounts-payable agent ingesting 1,500+ Gmail/Outlook invoices, matching Square POs, and posting to Oracle NetSuite with human-in-the-loop approvals.</p>
+                <div class="tags">
+                  <span>Oracle NetSuite</span><span>Supabase</span><span>React</span><span>Document AI</span><span>HITL</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 3: Awaaz Real-time Voice AI -->
-          <a href="detail.html?id=awaaz" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/chatbot.svg" alt="Awaaz Voice AI Assistant">
-            </div>
-            <div class="project-info">
-              <h3>Awaaz — Real-time Voice AI Assistant</h3>
-              <p>Real-time bilingual (Urdu/English) voice assistant with LiveKit Agents, ElevenLabs, FastAPI, pgvector memory &amp; Docker.</p>
-              <div class="tags">
-                <span>LiveKit</span><span>ElevenLabs</span><span>FastAPI</span><span>pgvector</span><span>React</span>
+            <!-- Company Project 2: QA Supervisor & Instrumentation -->
+            <a href="detail.html?id=qa-supervisor" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/qasupervisor.svg" alt="QA Supervisor & Instrumentation">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>QA Supervisor &amp; Instrumentation</h3>
+                <p>Zero-impact instrumentation shim across 142 edge functions, LLM-as-judge evaluation, token &amp; cost tracking, and 700+ automated Vitest/Playwright tests.</p>
+                <div class="tags">
+                  <span>Python</span><span>Supabase</span><span>Vitest</span><span>Playwright</span><span>LLM-as-Judge</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
 
-          <!-- Project 4: GoGuide -->
-          <a href="detail.html?id=goguide" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/goguide.jpg" alt="GoGuide">
-            </div>
-            <div class="project-info">
-              <h3>GoGuide - AI Travel Planner</h3>
-              <p>An AI-powered travel planning app built with FastAPI and CrewAI, where specialized agents (Location, Guide, Planner) generate personalized itineraries.</p>
-              <div class="tags">
-                <span>FastAPI</span><span>CrewAI</span><span>LangChain</span><span>Render</span>
+        <!-- Personal Projects Group -->
+        <div class="projects-group">
+          <div class="projects-group-header">
+            <span class="project-group-badge personal">Independent &amp; Open-Source</span>
+            <h3 class="projects-group-title">Personal Projects</h3>
+          </div>
+          <div class="projects-grid" id="personal-projects-grid">
+            <!-- Personal Project 1: Awaaz Real-time Voice AI -->
+            <a href="detail.html?id=awaaz" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/chatbot.svg" alt="Awaaz Voice AI Assistant">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Awaaz — Real-time Voice AI Assistant</h3>
+                <p>Real-time bilingual (Urdu/English) voice assistant with LiveKit Agents, ElevenLabs, FastAPI, pgvector memory &amp; Docker.</p>
+                <div class="tags">
+                  <span>LiveKit</span><span>ElevenLabs</span><span>FastAPI</span><span>pgvector</span><span>React</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 5: Adalat AI Courtroom -->
-          <a href="detail.html?id=adalat" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/aicourtroom.svg" alt="Adalat AI Courtroom Simulator">
-            </div>
-            <div class="project-info">
-              <h3>Adalat — AI Courtroom Simulator</h3>
-              <p>Multi-agent legal reasoning simulator under Pakistani law with BM25+HyDE hybrid retrieval &amp; 3-layer anti-hallucination defense.</p>
-              <div class="tags">
-                <span>Python</span><span>Gemini</span><span>Streamlit</span><span>Pydantic</span><span>SQLite</span>
+            <!-- Personal Project 2: GoGuide -->
+            <a href="detail.html?id=goguide" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/goguide.jpg" alt="GoGuide">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>GoGuide — AI Travel Planner</h3>
+                <p>An AI-powered travel planning app built with FastAPI and CrewAI, where specialized agents (Location, Guide, Planner) generate personalized itineraries.</p>
+                <div class="tags">
+                  <span>FastAPI</span><span>CrewAI</span><span>LangChain</span><span>Render</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 5: Hajj & Umrah AI Planner -->
-          <a href="detail.html?id=hajjumrah" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/hajjumrah.jpg" alt="Hajj &amp; Umrah AI Planner">
-            </div>
-            <div class="project-info">
-              <h3>Hajj & Umrah AI Planner</h3>
-              <p>A multi-agent Hajj and Umrah planner that creates personalized pilgrimage itineraries using RAG and a Streamlit frontend.</p>
-              <div class="tags">
-                <span>CrewAI</span><span>RAG</span><span>Streamlit</span>
+            <!-- Personal Project 3: Adalat AI Courtroom -->
+            <a href="detail.html?id=adalat" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/aicourtroom.svg" alt="Adalat AI Courtroom Simulator">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Adalat — AI Courtroom Simulator</h3>
+                <p>Multi-agent legal reasoning simulator under Pakistani law with BM25+HyDE hybrid retrieval &amp; 3-layer anti-hallucination defense.</p>
+                <div class="tags">
+                  <span>Python</span><span>Gemini</span><span>Streamlit</span><span>Pydantic</span><span>SQLite</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 6: Mock Interview Chatbot -->
-          <a href="detail.html?id=mockinterview" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/mockinterview.jpg" alt="Mock Interview Chatbot">
-            </div>
-            <div class="project-info">
-              <h3>Mock Interview Chatbot</h3>
-              <p>A conversational AI chatbot that simulates realistic interview scenarios and gives instant feedback to help candidates practice.</p>
-              <div class="tags">
-                <span>LangChain</span><span>LLM APIs</span><span>Python</span>
+            <!-- Personal Project 4: Mini AI Hub -->
+            <a href="detail.html?id=mini-ai-hub" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/miniaihub.svg" alt="Mini AI Hub">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Mini AI Hub</h3>
+                <p>Multi-agent runtime &amp; orchestrator for Finance and Marketing domains with Supabase integration and Stripe webhooks.</p>
+                <div class="tags">
+                  <span>JavaScript</span><span>Node.js</span><span>Supabase</span><span>Stripe</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 7: AI CV / Resume Assistant -->
-          <a href="detail.html?id=cvresume" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/cvresume.jpg" alt="AI CV / Resume Assistant">
-            </div>
-            <div class="project-info">
-              <h3>AI CV / Resume Assistant</h3>
-              <p>An AI-assisted tool that reviews resume content and suggests improvements using LLM-powered analysis.</p>
-              <div class="tags">
-                <span>LangChain</span><span>LLM APIs</span><span>Python</span>
+            <!-- Personal Project 5: Neural-Bridge: Production AI System -->
+            <a href="detail.html?id=neural-bridge" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/neuralbridge.svg" alt="Neural-Bridge Production AI">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Neural-Bridge: Production AI</h3>
+                <p>End-to-end MLOps pipeline: PyTorch vs TensorFlow CNN benchmarking on CIFAR-10, NLTK NLP, FastAPI &amp; Docker containers.</p>
+                <div class="tags">
+                  <span>PyTorch</span><span>TensorFlow</span><span>FastAPI</span><span>Docker</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 8: AI Language Translator -->
-          <a href="detail.html?id=translator" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/translator.svg" alt="AI Language Translator">
-            </div>
-            <div class="project-info">
-              <h3>AI Language Translator</h3>
-              <p>A context-aware translation tool powered by large language models for more natural results than rule-based translation.</p>
-              <div class="tags">
-                <span>LLM APIs</span><span>LangChain</span><span>Python</span>
+            <!-- Personal Project 6: Hajj & Umrah AI Planner -->
+            <a href="detail.html?id=hajjumrah" class="card-link project-card glass">
+              <div class="project-img">
+                <img src="/hajjumrah.jpg" alt="Hajj &amp; Umrah AI Planner">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Hajj &amp; Umrah AI Planner</h3>
+                <p>A multi-agent Hajj and Umrah planner that creates personalized pilgrimage itineraries using RAG and a Streamlit frontend.</p>
+                <div class="tags">
+                  <span>CrewAI</span><span>RAG</span><span>Streamlit</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 9: Multiagents -->
-          <a href="detail.html?id=multiagents" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/multiagents.svg" alt="Multiagents">
-            </div>
-            <div class="project-info">
-              <h3>Multiagents</h3>
-              <p>A multi-agent research system focused on financial and strategic analysis for long-term investment decisions.</p>
-              <div class="tags">
-                <span>Python</span><span>Multi-Agent</span><span>Research</span>
+            <!-- Additional Personal Projects (toggled via Show More) -->
+            <a href="detail.html?id=mockinterview" class="card-link project-card glass extra-project is-hidden">
+              <div class="project-img">
+                <img src="/mockinterview.jpg" alt="Mock Interview Chatbot">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Mock Interview Chatbot</h3>
+                <p>A conversational AI chatbot that simulates realistic interview scenarios and gives instant feedback to help candidates practice.</p>
+                <div class="tags">
+                  <span>LangChain</span><span>LLM APIs</span><span>Python</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 10: Mini AI Hub -->
-          <a href="detail.html?id=mini-ai-hub" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/miniaihub.svg" alt="Mini AI Hub">
-            </div>
-            <div class="project-info">
-              <h3>Mini AI Hub</h3>
-              <p>Multi-agent runtime & orchestrator for Finance and Marketing domains with Supabase integration and Stripe webhooks.</p>
-              <div class="tags">
-                <span>JavaScript</span><span>Node.js</span><span>Supabase</span><span>Stripe</span>
+            <a href="detail.html?id=cvresume" class="card-link project-card glass extra-project is-hidden">
+              <div class="project-img">
+                <img src="/cvresume.jpg" alt="AI CV / Resume Assistant">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>AI CV / Resume Assistant</h3>
+                <p>An AI-assisted tool that reviews resume content and suggests improvements using LLM-powered analysis.</p>
+                <div class="tags">
+                  <span>LangChain</span><span>LLM APIs</span><span>Python</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 11: Neural-Bridge: Production AI System -->
-          <a href="detail.html?id=neural-bridge" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/neuralbridge.svg" alt="Neural-Bridge Production AI">
-            </div>
-            <div class="project-info">
-              <h3>Neural-Bridge: Production AI</h3>
-              <p>End-to-end MLOps pipeline: PyTorch vs TensorFlow CNN benchmarking on CIFAR-10, NLTK NLP, FastAPI & Docker containers.</p>
-              <div class="tags">
-                <span>PyTorch</span><span>TensorFlow</span><span>FastAPI</span><span>Docker</span>
+            <a href="detail.html?id=translator" class="card-link project-card glass extra-project is-hidden">
+              <div class="project-img">
+                <img src="/translator.svg" alt="AI Language Translator">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>AI Language Translator</h3>
+                <p>A context-aware translation tool powered by large language models for more natural results than rule-based translation.</p>
+                <div class="tags">
+                  <span>LLM APIs</span><span>LangChain</span><span>Python</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 12: Mission Sustainability -->
-          <a href="detail.html?id=sustainability" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/sustainability.svg" alt="Mission Sustainability">
-            </div>
-            <div class="project-info">
-              <h3>Mission Sustainability</h3>
-              <p>Multi-agent environmental intelligence system auditing carbon disclosures, ESG regulations, and ecological sustainability.</p>
-              <div class="tags">
-                <span>CrewAI</span><span>LangChain</span><span>Python</span><span>ESG Analysis</span>
+            <a href="detail.html?id=multiagents" class="card-link project-card glass extra-project is-hidden">
+              <div class="project-img">
+                <img src="/multiagents.svg" alt="Multiagents">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Multiagents</h3>
+                <p>A multi-agent research system focused on financial and strategic analysis for long-term investment decisions.</p>
+                <div class="tags">
+                  <span>Python</span><span>Multi-Agent</span><span>Research</span>
+                </div>
+              </div>
+            </a>
 
-          <!-- Project 13: Research Discussion AI -->
-          <a href="detail.html?id=research-discussion" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/researchdiscussion.svg" alt="Research Discussion AI">
-            </div>
-            <div class="project-info">
-              <h3>Research Discussion AI</h3>
-              <p>Collaborative multi-agent deliberation framework featuring hypothesis generation, adversarial critique, and consensus synthesis.</p>
-              <div class="tags">
-                <span>Python</span><span>LangChain</span><span>Multi-Agent</span><span>Deliberation</span>
+            <a href="detail.html?id=sustainability" class="card-link project-card glass extra-project is-hidden">
+              <div class="project-img">
+                <img src="/sustainability.svg" alt="Mission Sustainability">
               </div>
-            </div>
-          </a>
+              <div class="project-info">
+                <h3>Mission Sustainability</h3>
+                <p>Multi-agent environmental intelligence system auditing carbon disclosures, ESG regulations, and ecological sustainability.</p>
+                <div class="tags">
+                  <span>CrewAI</span><span>LangChain</span><span>Python</span><span>ESG Analysis</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="detail.html?id=research-discussion" class="card-link project-card glass extra-project is-hidden">
+              <div class="project-img">
+                <img src="/researchdiscussion.svg" alt="Research Discussion AI">
+              </div>
+              <div class="project-info">
+                <h3>Research Discussion AI</h3>
+                <p>Collaborative multi-agent deliberation framework featuring hypothesis generation, adversarial critique, and consensus synthesis.</p>
+                <div class="tags">
+                  <span>Python</span><span>LangChain</span><span>Multi-Agent</span><span>Deliberation</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="projects-toggle-wrap">
+            <button type="button" id="toggle-more-projects" class="btn-outline">Show More Personal Projects (6)</button>
+          </div>
         </div>
       </div>
     </section>
@@ -490,10 +506,11 @@
         <div class="contact-card glass">
           <h2 class="section-title">Start a Project</h2>
           <p class="contact-lead">Have an idea? I can help turn it into a polished AI product, multi-agent workflow, or scalable backend system.</p>
-          <div class="resume-tags" style="margin-bottom: 2rem; justify-content: center;">
-            <span>📧 alihassanu066@gmail.com</span>
-            <span>📱 +92 307 1532386</span>
-            <span>📱 +92 305 4751551</span>
+          <div class="resume-tags contact-links" style="margin-bottom: 2rem; justify-content: center;">
+            <a href="mailto:alihassanu066@gmail.com">📧 alihassanu066@gmail.com</a>
+            <a href="tel:+923071532386">📱 +92 307 1532386</a>
+            <a href="tel:+923054751551">📱 +92 305 4751551</a>
+            <a href="https://github.com/AliHassan-7869" target="_blank" rel="noopener noreferrer">💻 GitHub ↗</a>
             <span>📍 Lahore, Pakistan</span>
           </div>
           <form id="contact-form">

@@ -308,6 +308,33 @@ window.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+// Toggle More Personal Projects
+const toggleProjectsBtn = document.getElementById('toggle-more-projects');
+if (toggleProjectsBtn) {
+  const extraProjects = document.querySelectorAll('.extra-project');
+  let expanded = false;
+
+  toggleProjectsBtn.addEventListener('click', () => {
+    expanded = !expanded;
+    extraProjects.forEach((card) => {
+      card.classList.toggle('is-hidden', !expanded);
+    });
+
+    if (expanded) {
+      gsap.fromTo(
+        extraProjects,
+        { y: 24, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.5, stagger: 0.08, ease: 'power2.out' }
+      );
+      toggleProjectsBtn.innerText = 'Show Fewer Personal Projects';
+    } else {
+      toggleProjectsBtn.innerText = `Show More Personal Projects (${extraProjects.length})`;
+    }
+
+    ScrollTrigger.refresh();
+  });
+}
+
 // Form Submission (Simulated)
 const contactForm = document.getElementById('contact-form');
 if (contactForm) {

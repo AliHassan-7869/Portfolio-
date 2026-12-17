@@ -72,7 +72,7 @@ export const projectDetails = {
     title: 'QA Supervisor & Instrumentation Agent',
     tagline: 'Friday Media Group — LLM-as-Judge & Edge Automation',
     icon: '⚡',
-    image: '/cvresume.jpg',
+    image: '/qasupervisor.svg',
     description: 'An autonomous QA Supervisor Agent that discovers, tests, and monitors production AI agents across Finance, Marketing, and Support using rule-based checks + LLM-as-judge and baseline regression testing, backed by a zero-impact shim across 142 edge functions and 700+ automated tests.',
     techStack: ['Python', 'Supabase', 'Vitest', 'Playwright', 'LLM-as-Judge', 'FastAPI', 'Redis'],
     features: [
