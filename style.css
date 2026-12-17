@@ -794,6 +794,34 @@ h1, h2, h3 {
   font-size: 1.1rem;
 }
 
+.exp-subnote {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+.exp-subgroup + .exp-subgroup {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.exp-subheading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 0.75rem;
+}
+
+.skills-group-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-color);
+  margin-bottom: 0.65rem;
+}
+
 .resume-actions {
   margin-top: 2.5rem;
   display: flex;

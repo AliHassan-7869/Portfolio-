@@ -5,9 +5,9 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Ali Hassan — AI/ML Engineer specializing in Generative AI, Multi-Agent Systems, RAG Pipelines, FastAPI, and LLM Evaluation." />
+  <meta name="description" content="Portfolio of Ali Hassan — AI/ML Engineer specializing in Generative AI, Multi-Agent Systems, Document AI, LLM Evaluation, and FastAPI/Supabase backends." />
   <meta name="theme-color" content="#050505" />
-  <title>Ali Hassan | AI/ML Engineer & Generative AI Developer</title>
+  <title>Ali Hassan | AI/ML Engineer — Generative AI & Multi-Agent Systems</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -53,11 +53,11 @@
         <div class="hero-grid">
           <div class="hero-content">
             <div class="hero-status">
-              <span class="status-pill">Junior AI Engineer @ Friday Media Group</span>
+              <span class="status-pill">AI Engineer @ Friday Media Group</span>
               <span class="status-pill">Remote • Lahore • Pakistan</span>
             </div>
-            <h1 class="reveal-text">AI/ML Engineer & <span class="gradient-text">Generative AI Developer</span></h1>
-            <p class="hero-subtitle">I build production AI agents, multi-agent systems, RAG pipelines, and scalable FastAPI backends — specializing in LLM evaluation, token cost tracking, and agent reliability.</p>
+            <h1 class="reveal-text">AI/ML Engineer | <span class="gradient-text">Generative AI & Multi-Agent Systems</span></h1>
+            <p class="hero-subtitle">I build production AI agents, multi-agent systems, Document AI pipelines, and scalable FastAPI/Supabase backends — from LLM-powered accounts payable (Oracle NetSuite) to automated QA & LLM cost monitoring.</p>
             <div class="hero-badges">
               <span>Python</span>
               <span>LangChain</span>
@@ -65,7 +65,8 @@
               <span>CrewAI</span>
               <span>FastAPI</span>
               <span>Supabase</span>
-              <span>RAG</span>
+              <span>Oracle NetSuite</span>
+              <span>React</span>
               <span>pgvector</span>
             </div>
             <div class="hero-btns">
@@ -96,16 +97,16 @@
         </div>
         <div class="about-text">
           <h2 class="section-title">About Me</h2>
-          <p>I am an AI/ML Engineer building production AI systems at the intersection of machine learning, multi-agent orchestration, and software architecture. Currently working as a <strong>Junior AI Engineer at <a href="https://www.fridaymediagroup.com" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">Friday Media Group ↗</a></strong>, I specialize in building multi-agent systems (CrewAI, LangChain, LangGraph), RAG pipelines (Pinecone, ChromaDB, pgvector), and edge function instrumentation with token cost & QA monitoring.</p>
+          <p>I am an AI/ML Engineer with one year of experience building production AI agents and multi-agent systems using LangChain, LangGraph, and CrewAI. Currently working as an <strong>AI Engineer at <a href="https://www.fridaymediagroup.com" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">Friday Media Group ↗</a></strong>, I built <strong>InvoiceIQ</strong> (an LLM-driven accounts-payable agent integrated with Oracle NetSuite and Square) and a <strong>QA Supervisor Agent</strong> with edge function instrumentation, LLM-as-judge evaluation, and per-test token &amp; cost monitoring.</p>
           <div class="stats-grid">
             <div class="stat-card glass">
-              <h3>700+</h3>
+              <h3>1,000+</h3>
               <p>Automated Agent Tests</p>
             </div>
             <div class="stat-card glass">
               <a href="https://www.fridaymediagroup.com" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
                 <h3 style="font-size: 1.35rem;">Friday Media Group ↗</h3>
-                <p>Junior AI Engineer</p>
+                <p>AI Engineer</p>
               </a>
             </div>
           </div>
@@ -120,46 +121,51 @@
         <div class="resume-grid">
           <div class="resume-card glass full-width">
             <h3>Professional Summary</h3>
-            <p>AI Engineer with hands-on experience building production AI agents, multi-agent systems, and LLM-powered applications using LangChain, LangGraph, and CrewAI. Built QA automation and token monitoring systems to improve agent reliability and control LLM costs. Develops scalable backends with FastAPI and Supabase, with working knowledge of SQL and Python data processing.</p>
+            <p>AI Engineer with one year of experience building production AI agents and multi-agent systems with LangChain, LangGraph, and CrewAI. Built a QA Supervisor Agent that tests production agents and tracks LLM costs, and InvoiceIQ, an AI accounts-payable agent that extracts invoices with an LLM and posts them to Oracle NetSuite. Builds FastAPI/Supabase backends.</p>
           </div>
 
           <!-- Detailed Experience Section -->
           <div class="resume-card glass full-width">
             <h3>Professional Experience</h3>
             <div class="exp-timeline">
-              <!-- Role 1 -->
+              <!-- Unified Role: Friday Media Group -->
               <div class="exp-item">
                 <div class="exp-header">
                   <div>
-                    <span class="exp-role">Junior AI Engineer</span>
+                    <span class="exp-role">AI Engineer</span>
                     <a href="https://www.fridaymediagroup.com" target="_blank" rel="noopener noreferrer" class="exp-company">@ Friday Media Group ↗</a>
+                    <p class="exp-subnote">Joined as AI Engineering Intern (Oct – Dec 2025); full-time AI Engineer since January 2026.</p>
                   </div>
-                  <span class="exp-date">January 2026 – Present</span>
+                  <span class="exp-date">October 2025 – Present</span>
                 </div>
-                <ul class="exp-bullets">
-                  <li>Built a zero-impact instrumentation shim across 142 edge functions that simulates and records side effects (DB writes, emails, refunds, API calls), enabling safe dry-run testing without affecting production data.</li>
-                  <li>Implemented per-test LLM token and cost tracking (input/output tokens, model calls, separate judge costs), giving clear visibility into the cost of testing each agent.</li>
-                  <li>Developed 700+ automated Vitest/Playwright tests across 35 test categories, covering functionality, security, prompt injection, concurrency, reliability, and edge cases.</li>
-                  <li>Built a real-time QA dashboard with Supabase Realtime for execution traces, token usage, and regression tracking.</li>
-                  <li>Built a QA Supervisor Agent that automatically discovers, tests, and monitors production AI agents across Finance, Marketing, and Customer Support.</li>
-                </ul>
-              </div>
 
-              <!-- Role 2 -->
-              <div class="exp-item">
-                <div class="exp-header">
-                  <div>
-                    <span class="exp-role">AI Engineering Intern</span>
-                    <a href="https://www.fridaymediagroup.com" target="_blank" rel="noopener noreferrer" class="exp-company">@ Friday Media Group ↗</a>
-                  </div>
-                  <span class="exp-date">October 2025 – December 2025</span>
+                <div class="exp-subgroup">
+                  <h4 class="exp-subheading">InvoiceIQ – AI Accounts-Payable Agent (Oracle NetSuite-integrated)</h4>
+                  <ul class="exp-bullets">
+                    <li>Built an AI accounts-payable agent that ingests supplier invoices from Gmail and Outlook (<strong>1,500+ emails in 60 days</strong>), using an LLM to extract header, line and VAT data and split multi-invoice PDFs.</li>
+                    <li>Developed GL coding and posting to <strong>Oracle NetSuite</strong> via REST and SuiteQL, with VAT reconciliation, duplicate detection, posting-period checks and dry-run review.</li>
+                    <li>Designed <strong>human-in-the-loop</strong> controls: PO and goods-received matching against Square, plus rule-driven approvals with one-click review links and escalation; nothing posts without approval.</li>
+                    <li>Built <strong>30+ Supabase Edge Functions</strong> and a React dashboard, backed by <strong>300+ automated test suites</strong> and an error-log process that catches regressions.</li>
+                  </ul>
                 </div>
-                <ul class="exp-bullets">
-                  <li>Built multi-agent systems with CrewAI and LangChain, orchestrating specialized agents for complex tasks.</li>
-                  <li>Developed RAG pipelines using Pinecone and ChromaDB to deliver context-aware AI responses.</li>
-                  <li>Built scalable FastAPI services backed by Supabase/PostgreSQL and Redis, with caching, session management, and query optimization.</li>
-                  <li>Created Python data pipelines (Pandas, NumPy) for data processing and transformation, following SOLID principles and clean architecture.</li>
-                </ul>
+
+                <div class="exp-subgroup">
+                  <h4 class="exp-subheading">QA Supervisor Agent</h4>
+                  <ul class="exp-bullets">
+                    <li>Built an agent that discovers, tests, and monitors production AI agents across Finance, Marketing, and Support, using rule-based checks + LLM-as-judge and regression testing against saved baselines.</li>
+                    <li>Built a zero-impact instrumentation shim across <strong>142 edge functions</strong> that simulates and records side effects (DB writes, emails, refunds, API calls), enabling safe dry-run testing without affecting production data.</li>
+                    <li>Implemented per-test token and cost tracking (input/output tokens, model calls, judge costs) for each agent.</li>
+                    <li>Developed <strong>700+ automated Vitest/Playwright tests across 35 test categories</strong>, covering functionality, security, prompt injection, concurrency, reliability, and edge cases.</li>
+                    <li>Built a real-time QA dashboard with Supabase Realtime for execution traces, token usage, and regression tracking.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-subgroup">
+                  <h4 class="exp-subheading">Earlier Work (Internship)</h4>
+                  <ul class="exp-bullets">
+                    <li>Built multi-agent systems (CrewAI, LangChain), RAG pipelines, and FastAPI services on Supabase/PostgreSQL and Redis.</li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -185,7 +191,20 @@
           </div>
 
           <div class="resume-card glass full-width">
-            <h3>Technical Skills & Tools</h3>
+            <h3>Technical Skills &amp; Tools</h3>
+            <p class="skills-group-label"><strong>Expertise</strong></p>
+            <div class="resume-tags" style="margin-bottom: 1.25rem;">
+              <span>Generative AI</span>
+              <span>AI Agents</span>
+              <span>Multi-Agent Systems</span>
+              <span>RAG</span>
+              <span>Prompt Engineering</span>
+              <span>Document AI &amp; Data Extraction</span>
+              <span>LLM Evaluation &amp; Token Monitoring</span>
+              <span>Machine Learning</span>
+              <span>System Design (HLD &amp; LLD)</span>
+            </div>
+            <p class="skills-group-label"><strong>Tools &amp; Technologies</strong></p>
             <div class="resume-tags">
               <span>Python</span>
               <span>LangChain</span>
@@ -194,8 +213,6 @@
               <span>Gemini</span>
               <span>Claude</span>
               <span>GPT</span>
-              <span>Pinecone</span>
-              <span>ChromaDB</span>
               <span>pgvector</span>
               <span>PyTorch</span>
               <span>scikit-learn</span>
@@ -204,10 +221,13 @@
               <span>Supabase</span>
               <span>Redis</span>
               <span>Docker</span>
+              <span>Git/GitHub</span>
               <span>Vitest</span>
               <span>Playwright</span>
-              <span>Pandas</span>
+              <span>pandas</span>
               <span>SQL</span>
+              <span>Oracle NetSuite</span>
+              <span>React</span>
             </div>
           </div>
         </div>
@@ -230,30 +250,31 @@
           <span>CrewAI</span>
           <span>FastAPI</span>
           <span>Supabase</span>
-          <span>Pinecone</span>
+          <span>Oracle NetSuite</span>
+          <span>React</span>
           <span>pgvector</span>
           <span>Docker</span>
         </div>
         <div class="skills-grid">
           <a href="detail.html?id=ai-agents" class="card-link skill-card glass">
             <div class="skill-icon">🤖</div>
-            <h3>AI Agents & Multi-Agents</h3>
-            <p>CrewAI, LangChain, LangGraph, LLM Orchestration</p>
+            <h3>AI Agents &amp; Multi-Agents</h3>
+            <p>CrewAI, LangChain, LangGraph, Human-in-the-Loop Orchestration</p>
           </a>
           <a href="detail.html?id=genai" class="card-link skill-card glass">
             <div class="skill-icon">🧠</div>
-            <h3>Generative AI & RAG</h3>
-            <p>Gemini, Claude, GPT, Pinecone, ChromaDB, pgvector</p>
+            <h3>Generative AI &amp; Document AI</h3>
+            <p>Gemini, Claude, GPT, RAG, Invoice Extraction, pgvector</p>
           </a>
           <a href="detail.html?id=backend" class="card-link skill-card glass">
             <div class="skill-icon">⚙️</div>
-            <h3>Backend & Cloud</h3>
-            <p>FastAPI, PostgreSQL, Supabase, Redis, Docker</p>
+            <h3>Backend, Cloud &amp; ERP</h3>
+            <p>FastAPI, Supabase, PostgreSQL, Oracle NetSuite, React, Docker</p>
           </a>
           <a href="detail.html?id=automation" class="card-link skill-card glass">
             <div class="skill-icon">⚡</div>
-            <h3>QA & Token Monitoring</h3>
-            <p>Vitest, Playwright, Edge Instrumentation, LLM Evaluation</p>
+            <h3>QA &amp; Token Monitoring</h3>
+            <p>Vitest, Playwright, LLM-as-Judge, Edge Instrumentation</p>
           </a>
         </div>
       </div>
@@ -264,44 +285,44 @@
       <div class="container">
         <h2 class="section-title centered">Featured <span class="gradient-text">Projects</span></h2>
         <div class="projects-grid">
-          <!-- Project 1: Adalat AI Courtroom -->
-          <a href="detail.html?id=adalat" class="card-link project-card glass">
+          <!-- Project 1: InvoiceIQ AI Accounts-Payable Agent -->
+          <a href="detail.html?id=invoiceiq" class="card-link project-card glass">
             <div class="project-img">
-              <img src="/aicourtroom.svg" alt="Adalat AI Courtroom Simulator">
+              <img src="/invoiceiq.svg" alt="InvoiceIQ AI Accounts-Payable Agent">
             </div>
             <div class="project-info">
-              <h3>Adalat — AI Courtroom Simulator</h3>
-              <p>Multi-agent legal reasoning simulator under Pakistani law with BM25+HyDE hybrid retrieval & 3-layer anti-hallucination defense.</p>
+              <h3>InvoiceIQ — AI Accounts-Payable Agent</h3>
+              <p>LLM accounts-payable agent ingesting 1,500+ Gmail/Outlook invoices, matching Square POs, and posting to Oracle NetSuite with human-in-the-loop approvals.</p>
               <div class="tags">
-                <span>Python</span><span>Gemini</span><span>Streamlit</span><span>Pydantic</span><span>SQLite</span>
+                <span>Oracle NetSuite</span><span>Supabase</span><span>React</span><span>Document AI</span><span>HITL</span>
               </div>
             </div>
           </a>
 
-          <!-- Project 2: Awaaz Real-time Voice AI -->
+          <!-- Project 2: QA Supervisor & Instrumentation -->
+          <a href="detail.html?id=qa-supervisor" class="card-link project-card glass">
+            <div class="project-img">
+              <img src="/cvresume.jpg" alt="QA Supervisor & Instrumentation">
+            </div>
+            <div class="project-info">
+              <h3>QA Supervisor &amp; Instrumentation</h3>
+              <p>Zero-impact instrumentation shim across 142 edge functions, LLM-as-judge evaluation, token &amp; cost tracking, and 700+ automated Vitest/Playwright tests.</p>
+              <div class="tags">
+                <span>Python</span><span>Supabase</span><span>Vitest</span><span>Playwright</span><span>LLM-as-Judge</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 3: Awaaz Real-time Voice AI -->
           <a href="detail.html?id=awaaz" class="card-link project-card glass">
             <div class="project-img">
               <img src="/chatbot.svg" alt="Awaaz Voice AI Assistant">
             </div>
             <div class="project-info">
               <h3>Awaaz — Real-time Voice AI Assistant</h3>
-              <p>Real-time bilingual (Urdu/English) voice assistant with LiveKit Agents, ElevenLabs, FastAPI, pgvector memory & Docker.</p>
+              <p>Real-time bilingual (Urdu/English) voice assistant with LiveKit Agents, ElevenLabs, FastAPI, pgvector memory &amp; Docker.</p>
               <div class="tags">
                 <span>LiveKit</span><span>ElevenLabs</span><span>FastAPI</span><span>pgvector</span><span>React</span>
-              </div>
-            </div>
-          </a>
-
-          <!-- Project 3: QA Supervisor & Instrumentation -->
-          <a href="detail.html?id=qa-supervisor" class="card-link project-card glass">
-            <div class="project-img">
-              <img src="/cvresume.jpg" alt="QA Supervisor & Instrumentation">
-            </div>
-            <div class="project-info">
-              <h3>QA Supervisor & Instrumentation</h3>
-              <p>Zero-impact instrumentation shim across 142 edge functions, LLM token & cost tracking, and 700+ automated Vitest/Playwright tests.</p>
-              <div class="tags">
-                <span>Python</span><span>Supabase</span><span>Vitest</span><span>Playwright</span><span>Redis</span>
               </div>
             </div>
           </a>
@@ -313,9 +334,23 @@
             </div>
             <div class="project-info">
               <h3>GoGuide - AI Travel Planner</h3>
-              <p>An AI-powered travel planning app built with FastAPI and CrewAI, using a multi-agent architecture to generate personalized itineraries.</p>
+              <p>An AI-powered travel planning app built with FastAPI and CrewAI, where specialized agents (Location, Guide, Planner) generate personalized itineraries.</p>
               <div class="tags">
-                <span>FastAPI</span><span>CrewAI</span><span>LangChain</span>
+                <span>FastAPI</span><span>CrewAI</span><span>LangChain</span><span>Render</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 5: Adalat AI Courtroom -->
+          <a href="detail.html?id=adalat" class="card-link project-card glass">
+            <div class="project-img">
+              <img src="/aicourtroom.svg" alt="Adalat AI Courtroom Simulator">
+            </div>
+            <div class="project-info">
+              <h3>Adalat — AI Courtroom Simulator</h3>
+              <p>Multi-agent legal reasoning simulator under Pakistani law with BM25+HyDE hybrid retrieval &amp; 3-layer anti-hallucination defense.</p>
+              <div class="tags">
+                <span>Python</span><span>Gemini</span><span>Streamlit</span><span>Pydantic</span><span>SQLite</span>
               </div>
             </div>
           </a>

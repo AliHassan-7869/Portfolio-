@@ -1,4 +1,27 @@
 export const projectDetails = {
+  'invoiceiq': {
+    title: 'InvoiceIQ — AI Accounts-Payable Agent',
+    tagline: 'Oracle NetSuite-Integrated Document AI & HITL System',
+    icon: '🧾',
+    image: '/invoiceiq.svg',
+    description: 'An AI accounts-payable agent that ingests supplier invoices from Gmail and Outlook (1,500+ emails in 60 days), extracts header, line, and VAT data with an LLM, splits multi-invoice PDFs, and posts GL-coded entries to Oracle NetSuite with human-in-the-loop approvals.',
+    techStack: ['Oracle NetSuite', 'REST & SuiteQL', 'Supabase Edge Functions', 'React', 'Document AI', 'LLM Extraction', 'Square API', 'Vitest'],
+    features: [
+      'Email & PDF Ingestion: Automated ingestion from Gmail and Outlook (1,500+ emails in 60 days) with LLM extraction of header, line, and VAT data plus multi-invoice PDF splitting.',
+      'Oracle NetSuite Integration: GL coding and posting via REST and SuiteQL, with VAT reconciliation, duplicate detection, posting-period checks, and dry-run review.',
+      'Human-in-the-Loop Controls: PO and goods-received matching against Square, plus rule-driven approvals with one-click review links and escalation — nothing posts without approval.',
+      'Production Infrastructure: 30+ Supabase Edge Functions, a React review dashboard, 300+ automated test suites, and an error-log process that catches regressions.'
+    ],
+    workflow: [
+      { step: '01', title: 'Email & PDF Ingestion', desc: 'Connected Gmail and Outlook pipelines to ingest supplier emails and split multi-invoice PDFs automatically.' },
+      { step: '02', title: 'LLM Document Extraction', desc: 'Extracted structured header, line-item, and VAT fields with validation and duplicate detection.' },
+      { step: '03', title: 'Matching & HITL Approval', desc: 'Matched purchase orders and goods received against Square and routed invoices through rule-driven one-click approvals.' },
+      { step: '04', title: 'NetSuite Posting & QA', desc: 'Posted GL-coded entries to Oracle NetSuite via REST and SuiteQL across 30+ Edge Functions backed by 300+ test suites.' }
+    ],
+    challenge: 'Manual accounts-payable workflows are slow and error-prone, while fully autonomous ERP posting risks duplicate entries, VAT mismatches, or unapproved financial postings.',
+    solution: 'Engineered an end-to-end LLM extraction and GL-coding pipeline with strict human-in-the-loop approval gates, Square PO matching, dry-run validation, and 300+ automated tests.',
+    results: 'Processed 1,500+ supplier invoice emails in 60 days with zero unapproved postings, backed by 30+ Supabase Edge Functions and a React review dashboard.'
+  },
   'adalat': {
     title: 'Adalat — AI Courtroom Simulator',
     tagline: 'Multi-Agent Pakistani Legal Reasoning System',
@@ -47,26 +70,26 @@ export const projectDetails = {
   },
   'qa-supervisor': {
     title: 'QA Supervisor & Instrumentation Agent',
-    tagline: 'Friday Media Group — Edge & Token Automation',
+    tagline: 'Friday Media Group — LLM-as-Judge & Edge Automation',
     icon: '⚡',
     image: '/cvresume.jpg',
-    description: 'Built a zero-impact instrumentation shim across 142 edge functions that simulates side effects, token tracking systems, and 700+ automated Vitest/Playwright tests across 35 categories.',
-    techStack: ['Python', 'Supabase', 'Vitest', 'Playwright', 'FastAPI', 'Redis', 'LLM Evaluation'],
+    description: 'An autonomous QA Supervisor Agent that discovers, tests, and monitors production AI agents across Finance, Marketing, and Support using rule-based checks + LLM-as-judge and baseline regression testing, backed by a zero-impact shim across 142 edge functions and 700+ automated tests.',
+    techStack: ['Python', 'Supabase', 'Vitest', 'Playwright', 'LLM-as-Judge', 'FastAPI', 'Redis'],
     features: [
-      'Edge Function Instrumentation: Zero-impact shim across 142 edge functions for safe dry-run testing.',
-      'Token & Cost Monitoring: Per-test input/output token tracking, model call metrics, and separate judge cost analysis.',
-      'Comprehensive Test Suite: 700+ automated Vitest & Playwright tests covering security, prompt injection, and reliability.',
-      'Real-Time Dashboard: Built with Supabase Realtime for execution traces, token usage, and regression tracking.'
+      'Autonomous Agent QA: Discovers, tests, and monitors production AI agents across Finance, Marketing, and Support using rule-based checks + LLM-as-judge and regression testing against saved baselines.',
+      'Edge Function Instrumentation: Zero-impact shim across 142 edge functions that simulates and records side effects (DB writes, emails, refunds, API calls) for safe dry-run testing.',
+      'Token & Cost Monitoring: Per-test input/output token tracking, model call metrics, and separate judge cost analysis for every agent.',
+      'Comprehensive Test Suite & Realtime Dashboard: 700+ automated Vitest/Playwright tests across 35 categories plus a Supabase Realtime dashboard for traces, token usage, and regression tracking.'
     ],
     workflow: [
-      { step: '01', title: 'Instrumentation Shim', desc: 'Created dry-run simulation layer for DB writes, emails, refunds, and external API calls.' },
-      { step: '02', title: 'Token & Cost Engine', desc: 'Built fine-grained metrics tracking for LLM calls and evaluation costs.' },
-      { step: '03', title: 'QA Automation', desc: 'Authored 700+ automated test cases covering prompt injection, concurrency, and security.' },
-      { step: '04', title: 'Realtime Dashboard', desc: 'Connected Supabase Realtime for instant trace visualization and regression alerts.' }
+      { step: '01', title: 'Instrumentation Shim', desc: 'Created a zero-impact dry-run simulation layer across 142 edge functions for DB writes, emails, refunds, and external API calls.' },
+      { step: '02', title: 'LLM-as-Judge & Baselines', desc: 'Combined rule-based checks with LLM-as-judge scoring and regression testing against saved baselines.' },
+      { step: '03', title: 'Token & Cost Engine', desc: 'Implemented per-test input/output token, model call, and judge cost tracking.' },
+      { step: '04', title: 'QA Suite & Realtime Dashboard', desc: 'Authored 700+ Vitest/Playwright tests across 35 categories and built a Supabase Realtime dashboard for traces and regressions.' }
     ],
-    challenge: 'Testing AI agents in production risks unintended side effects (refunds, emails, DB writes) and unmonitored LLM token costs.',
-    solution: 'Developed an edge function instrumentation shim alongside automated token tracking and a QA supervisor agent.',
-    results: 'Enabled safe dry-run testing across 142 edge functions, tracked token spend, and reduced regression errors.'
+    challenge: 'Testing AI agents in production risks unintended side effects (refunds, emails, DB writes), silent prompt regressions, and unmonitored LLM token costs.',
+    solution: 'Developed a zero-impact edge function instrumentation shim paired with LLM-as-judge baseline evaluation, per-test token tracking, and a QA Supervisor Agent.',
+    results: 'Enabled safe dry-run testing across 142 edge functions, automated 700+ tests across 35 categories, and delivered full visibility into agent quality and LLM spend.'
   },
   'goguide': {
     title: 'GoGuide',
@@ -412,74 +435,74 @@ export const projectDetails = {
   // Skills mappings
   'ai-agents': {
     title: 'AI Agents & Multi-Agent Systems',
-    tagline: 'Autonomous, Orchestrated AI',
+    tagline: 'Autonomous, Human-in-the-Loop AI',
     icon: '🤖',
-    description: 'Designing and building multi-agent AI systems where specialized agents collaborate to solve complex, multi-step problems.',
-    techStack: ['CrewAI', 'LangChain', 'LangGraph', 'LLM Orchestration'],
+    description: 'Designing and building production AI agents and multi-agent systems with LangChain, LangGraph, and CrewAI — including human-in-the-loop approval workflows and system design (HLD & LLD).',
+    techStack: ['CrewAI', 'LangChain', 'LangGraph', 'Human-in-the-Loop', 'System Design (HLD & LLD)'],
     features: [
       'Agent role design for focused, specialized reasoning',
-      'Multi-agent coordination for complex, multi-step tasks',
-      'RAG integration for grounded, accurate responses',
-      'Production deployment of agent-based systems'
+      'Human-in-the-loop controls with rule-driven approvals & escalation',
+      'Multi-agent coordination for Finance, Marketing, Support & Travel domains',
+      'Production deployment with regression tracking and dry-run safety'
     ],
     workflow: [
-      { step: '01', title: 'Problem Decomposition', desc: 'Breaking complex tasks into specialized agent roles that each own a clear part of the problem.' },
-      { step: '02', title: 'Agent Orchestration', desc: 'Coordinating agents with CrewAI and LangChain so their outputs combine into a coherent result.' },
-      { step: '03', title: 'Grounding & Deployment', desc: 'Adding RAG for accuracy and shipping the system with Docker on platforms like Render.' }
+      { step: '01', title: 'System Design (HLD & LLD)', desc: 'Decomposing complex workflows into specialized agents, approval gates, and clear failure boundaries.' },
+      { step: '02', title: 'Agent Orchestration', desc: 'Coordinating agents with LangGraph, LangChain, and CrewAI for reliable multi-step execution.' },
+      { step: '03', title: 'Safety & Deployment', desc: 'Adding dry-run validation, human-in-the-loop reviews, and automated test coverage before production release.' }
     ]
   },
   'genai': {
-    title: 'Generative AI & LLMs',
-    tagline: 'Applied Large Language Models',
+    title: 'Generative AI & Document AI',
+    tagline: 'Applied LLMs, Extraction & RAG',
     icon: '🧠',
-    description: 'Building practical applications on top of large language models — from prompt design to full-stack AI product integration.',
-    techStack: ['LangChain', 'LangGraph', 'Gemini', 'Claude', 'GPT', 'Pinecone', 'pgvector'],
+    description: 'Building practical applications on top of large language models — from Document AI invoice extraction and multi-PDF splitting to RAG pipelines and prompt engineering.',
+    techStack: ['Gemini', 'Claude', 'GPT', 'Document AI', 'RAG', 'pgvector', 'Prompt Engineering'],
     features: [
-      'Prompt engineering for reliable, task-specific outputs',
-      'LLM API integration (Gemini, Claude, GPT, DeepSeek)',
-      'LLM evaluation, token & cost monitoring',
-      'Retrieval-augmented generation (RAG) with Pinecone & pgvector'
+      'Document AI & Data Extraction (header, line-item, VAT parsing, multi-invoice PDF splitting)',
+      'LLM API integration across Gemini, Claude, and GPT',
+      'Retrieval-augmented generation (RAG) with pgvector & PostgreSQL',
+      'Prompt engineering, structured outputs, and anti-hallucination guardrails'
     ],
     workflow: [
-      { step: '01', title: 'Model Selection', desc: 'Choosing the right LLM and API for a given task and cost/performance tradeoff.' },
-      { step: '02', title: 'Prompt & RAG Design', desc: 'Crafting prompts and retrieval pipelines that keep model output accurate and on-task.' },
-      { step: '03', title: 'Application Integration', desc: 'Wiring LLM output into real applications with clean API boundaries.' }
+      { step: '01', title: 'Model & Schema Selection', desc: 'Choosing the right LLM and structured output schema for accuracy and cost efficiency.' },
+      { step: '02', title: 'Prompt & Retrieval Design', desc: 'Crafting prompts, extraction rules, and RAG pipelines grounded in verified data.' },
+      { step: '03', title: 'Validation & Integration', desc: 'Adding reconciliation, duplicate checks, and clean API boundaries into production apps.' }
     ]
   },
   'backend': {
-    title: 'Backend & Deployment',
+    title: 'Backend, Cloud & ERP Integration',
     tagline: 'Shipping AI to Production',
     icon: '⚙️',
-    description: 'Building and deploying backend services that bring AI systems from notebook to production.',
-    techStack: ['FastAPI', 'PostgreSQL', 'Supabase', 'Redis', 'Docker'],
+    description: 'Building scalable backend services, React dashboards, and enterprise ERP integrations that take AI systems from prototype to production.',
+    techStack: ['FastAPI', 'Supabase', 'PostgreSQL', 'Oracle NetSuite', 'React', 'Redis', 'Docker', 'SQL'],
     features: [
-      'RESTful API development with FastAPI',
-      'Database & Vector Search with Supabase, PostgreSQL & pgvector',
-      'Containerized deployments with Docker & Render',
-      'Automated testing with Vitest & Playwright'
+      'RESTful APIs with FastAPI and 30+ Supabase Edge Functions',
+      'Enterprise ERP integration with Oracle NetSuite (REST & SuiteQL) and Square',
+      'React dashboards for real-time QA traces and human-in-the-loop invoice review',
+      'Containerized deployments with Docker, PostgreSQL/pgvector, Redis, and Git/GitHub'
     ],
     workflow: [
-      { step: '01', title: 'API Design', desc: 'Structuring clean, well-documented FastAPI endpoints for AI-powered services.' },
-      { step: '02', title: 'Containerization', desc: 'Packaging services with Docker for consistent, portable deployment.' },
-      { step: '03', title: 'Cloud Deployment', desc: 'Shipping and maintaining services on Render/Supabase, resolving issues as they come up.' }
+      { step: '01', title: 'API & Schema Design', desc: 'Structuring clean FastAPI services, Edge Functions, and PostgreSQL/Supabase schemas.' },
+      { step: '02', title: 'ERP & Frontend Wiring', desc: 'Connecting Oracle NetSuite, Square, and React dashboards with strict validation.' },
+      { step: '03', title: 'Containerization & CI', desc: 'Packaging with Docker and maintaining reliable deployments with automated test suites.' }
     ]
   },
   'automation': {
-    title: 'Automation & QA Testing',
-    tagline: 'Agent Reliability & Token Tracking',
+    title: 'QA & LLM Token Monitoring',
+    tagline: 'Agent Reliability, LLM-as-Judge & Cost Control',
     icon: '⚡',
-    description: 'Building QA supervisor agents, edge function dry-run instrumentation shims, and token tracking systems.',
-    techStack: ['Vitest', 'Playwright', 'Supabase Realtime', 'Python', 'N8N'],
+    description: 'Building QA Supervisor Agents, zero-impact edge function dry-run shims, LLM-as-judge evaluation pipelines, and per-test token/cost monitoring.',
+    techStack: ['Vitest', 'Playwright', 'LLM-as-Judge', 'Supabase Realtime', 'Python'],
     features: [
-      'Zero-impact edge function dry-run shims',
-      'LLM token, cost & regression tracking',
-      '700+ automated tests across 35 categories',
-      'Realtime QA execution trace dashboards'
+      'Zero-impact instrumentation shim across 142 edge functions',
+      'Rule-based checks + LLM-as-judge and baseline regression testing',
+      'Per-test input/output token, model call, and judge cost tracking',
+      '1,000+ automated tests (700+ QA Supervisor + 300+ InvoiceIQ) and Realtime dashboards'
     ],
     workflow: [
-      { step: '01', title: 'Workflow Mapping', desc: 'Identifying edge side-effects and critical test categories worth automating.' },
-      { step: '02', title: 'Instrumentation Build', desc: 'Building dry-run simulation layers for safe automated agent execution.' },
-      { step: '03', title: 'Testing & Refinement', desc: 'Validating end-to-end execution traces and monitoring token budgets.' }
+      { step: '01', title: 'Side-Effect Instrumentation', desc: 'Building dry-run shims to intercept and record DB writes, emails, refunds, and API calls safely.' },
+      { step: '02', title: 'Automated Eval & Tests', desc: 'Authoring Vitest/Playwright suites and LLM-as-judge checks against saved baselines.' },
+      { step: '03', title: 'Realtime Observability', desc: 'Streaming execution traces, token usage, and regression alerts into a Supabase Realtime dashboard.' }
     ]
   }
 };
