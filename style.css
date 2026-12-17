@@ -683,16 +683,18 @@ h1, h2, h3 {
 }
 
 .resume-card ul li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.8rem;
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
 }
 
 .resume-card ul li::before {
   content: '•';
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--primary);
   font-weight: 700;
-  margin-top: 0.2rem;
 }
 
 .resume-tags {
@@ -776,7 +778,8 @@ h1, h2, h3 {
   gap: 0.8rem;
 }
 
-.exp-bullets li {
+.resume-card .exp-bullets li {
+  display: block;
   position: relative;
   padding-left: 1.5rem;
   color: var(--text-muted);
@@ -784,7 +787,13 @@ h1, h2, h3 {
   line-height: 1.75;
 }
 
-.exp-bullets li::before {
+.resume-card .exp-bullets li strong,
+.resume-card ul li strong {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.resume-card .exp-bullets li::before {
   content: "▹";
   position: absolute;
   left: 0;
